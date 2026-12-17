@@ -1,0 +1,22 @@
+name: pulsix-home
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - home-maintenance
+    - energy
+    - remote
+about:
+  title: Pulsix Home
+  description: Find appliance models, maintenance notes, warranties and electricity use in homeowner-approved records.
+  icon: https://pulsixhome.ai/pulsix-home-mark.svg
+remote:
+  transport_type: streamable-http
+  url: https://pulsixhome.ai/mcp
+oauth:
+  - provider: pulsix-home
+    secret: pulsix-home.personal_access_token
+    env: PULSIX_HOME_PERSONAL_ACCESS_TOKEN
